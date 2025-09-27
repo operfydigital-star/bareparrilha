@@ -1,0 +1,88 @@
+{
+  "hash": "e6d24cdc",
+  "configHash": "df589d1b",
+  "lockfileHash": "b4d89bf5",
+  "browserHash": "65f933d4",
+  "optimized": {
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "98d06fde",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "23f9b3e3",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "5b3cbb13",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "614a236f",
+      "needsInterop": true
+    },
+    "@google/genai": {
+      "src": "../../@google/genai/dist/web/index.mjs",
+      "file": "@google_genai.js",
+      "fileHash": "1a1f40dc",
+      "needsInterop": false
+    },
+    "html2canvas": {
+      "src": "../../html2canvas/dist/html2canvas.esm.js",
+      "file": "html2canvas.js",
+      "fileHash": "1b4d9420",
+      "needsInterop": false
+    },
+    "jspdf": {
+      "src": "../../jspdf/dist/jspdf.es.min.js",
+      "file": "jspdf.js",
+      "fileHash": "065c3de5",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "4d3a7339",
+      "needsInterop": true
+    },
+    "@supabase/supabase-js": {
+      "src": "../../@supabase/supabase-js/dist/module/index.js",
+      "file": "@supabase_supabase-js.js",
+      "fileHash": "73a6546f",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "browser-EMB7CRMN": {
+      "file": "browser-EMB7CRMN.js"
+    },
+    "purify.es-25GRGOID": {
+      "file": "purify__es-25GRGOID.js"
+    },
+    "index.es-SE5REMRA": {
+      "file": "index__es-SE5REMRA.js"
+    },
+    "chunk-5H4R2CZR": {
+      "file": "chunk-5H4R2CZR.js"
+    },
+    "chunk-D7ZASVPN": {
+      "file": "chunk-D7ZASVPN.js"
+    },
+    "chunk-U3XDO3EQ": {
+      "file": "chunk-U3XDO3EQ.js"
+    },
+    "chunk-FDMQADGV": {
+      "file": "chunk-FDMQADGV.js"
+    },
+    "chunk-V4OQ3NZ2": {
+      "file": "chunk-V4OQ3NZ2.js"
+    }
+  }
+}
